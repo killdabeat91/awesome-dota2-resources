@@ -90,6 +90,9 @@
 8. ### [Hawk.live — Dota 2](https://hawk.live/dota-2)
    Aggregated guides and tips for players looking to improve their overall gameplay.
 
+9. ### [DotaSense](https://dotasense.com/)
+   Free Dota 2 timer app for Windows plus a manual browser timer and reviewed guides for objective timings, ward spots, hotkeys, and drafting. Core timing requires no account; the site discloses the current Windows signing status.
+
 ---
 
 ## 📊 Stats & Analytics Tools
